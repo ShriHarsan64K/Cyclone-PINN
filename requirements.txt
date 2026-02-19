@@ -1,0 +1,14 @@
+torch>=2.0
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+xarray
+netCDF4
+cdsapi
+cartopy
+pyyaml
+tqdm
+wandb
+jupyter

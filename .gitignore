@@ -1,0 +1,6 @@
+cyclone_pinn_env/
+data/raw/
+__pycache__/
+*.pyc
+*.pth
+.cdsapirc

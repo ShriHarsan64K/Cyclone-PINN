@@ -1,0 +1,33 @@
+storm:
+  name: "Hurricane Ida"
+  year: 2021
+  basin: "NA"
+  timestamp: "2021-08-29 12:00" # peak intensity moment
+
+domain:
+  lat_min: 24.0
+  lat_max: 34.0
+  lon_min: -95.0
+  lon_max: -85.0
+  pressure_level: 850 # hPa
+
+data:
+  sparsity: 0.20 # keep only 20% of ERA5 points
+  noise_std: 0.5 # m/s noise added to observations
+
+model:
+  hidden_layers: 6
+  hidden_size: 128
+  fourier_features: 64
+  activation: "tanh"
+
+training:
+  epochs: 10000
+  lr: 1e-3
+  lambda_physics: 1.0
+  lambda_data: 1.0
+  lbfgs_epochs: 1000
+
+output:
+  model_path: "models/pinn_cyclone.pt"
+  results_path: "results/"
